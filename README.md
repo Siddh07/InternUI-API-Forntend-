@@ -1,50 +1,50 @@
-# InternUI-API-Forntend- (Portal)
+# InternUI-API-Frontend (Portal)
 
 [![Live Status](https://img.shields.io/badge/Status-Live-green?style=flat-square)](https://restcountries.com/v3.1/region/asia)
 [![Next.js](https://img.shields.io/badge/Framework-Next.js%2016-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/CSS-Tailwind%204-06B6D4?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
 
-A premium, structured portal for exploring live country data — built with high-performance animations, real-time API fetching, and a sophisticated dashboard interface.
+A structured portal for exploring live country data, built with high-performance animations, real-time API fetching, and a clean dashboard interface.
 
-## 🚀 Overview
+## Overview
 
-**InternUI Portal** is a modern web application designed for data visualization and management. It serves as a comprehensive dashboard that fetches live data from the **REST Countries API (v3.1)**, specifically focusing on the Asia region, to provide insightful metrics and a searchable inventory.
+InternUI Portal is a web application designed for data visualization and management. The application fetches live data from the REST Countries API (v3.1), focusing on the Asia region, to provide insightful metrics and a searchable inventory.
 
-### ✨ Key Features
+### Key Features
 
-- **Live Data Pipeline**: Real-time fetching from `restcountries.com` with robust error handling and loading states.
-- **Dynamic Dashboard**: Animated counters and metric cards (Total Countries, Update Frequency, Regions).
-- **Data Inventory**: A sophisticated data table component for detailed exploration.
-- **Premium Aesthetics**: Smooth transitions, hover effects, and a unified design system using Tailwind CSS 4.
-- **Responsive Portal Layout**: A sidebar-driven layout optimized for all screen sizes.
+- **Live Data Pipeline**: Real-time fetching from the REST Countries service with robust error handling.
+- **Dynamic Dashboard**: Responsive metrics and statistics for data analysis.
+- **Data Inventory**: A structured data table for detailed exploration and filtering.
+- **Modern UI**: Clean design system built with Tailwind CSS 4 and smooth transitions.
+- **Responsive Layout**: Sidebar-driven architecture optimized for various screen resolutions.
 
 ---
 
-## 📚 Documentation
+## Documentation
 
-Detailed documentation for this project is organized within the repository to assist developers in understanding the architecture and integration patterns.
+This project includes organized documentation to assist developers in understanding the internal architecture and integration patterns.
 
-- **System Architecture**: Overview of the component hierarchy and state management.
-- **API Integration Guide**: Details on how the application interacts with the REST Countries API.
-- **Styling System**: Documentation on the custom tokens and Tailwind 4 configuration used for the portal's UI.
-- **Contributing**: Guidelines for adding new features or reporting bugs.
+- **System Architecture**: Detailed overview of the component hierarchy and state management.
+- **API Integration**: Specifications on the interaction with the REST Countries API.
+- **Styling System**: Documentation regarding custom utility tokens and Tailwind 4 configuration.
+- **Contribution Guidelines**: Procedures for feature development and bug reporting.
 
 > [!TIP]
-> For a quick start on the core rules and conventions used in this project, refer to the [AGENTS.md](./AGENTS.md) file.
+> For a summary of the core development standards, please refer to the [AGENTS.md](./AGENTS.md) documentation.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Framework**: [Next.js](https://nextjs.org/) (App Router)
-- **Library**: [React 19](https://react.dev/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Data Source**: [REST Countries API](https://restcountries.com/)
+- **Framework**: Next.js (App Router)
+- **Library**: React 19
+- **Styling**: Tailwind CSS v4
+- **Language**: TypeScript
+- **Data Source**: REST Countries API
 
 ---
 
-## 🏁 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js 18.x or higher
@@ -69,24 +69,24 @@ Detailed documentation for this project is organized within the repository to as
     ```
 
 4.  **Open in browser**:
-    Navigate to [http://localhost:3000](http://localhost:3000) to view the portal.
+    Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
-├── app/              # Next.js App Router (Pages & Layouts)
-├── components/       # Reusable UI & Layout components
-│   ├── Data/         # Data-specific components (Tables, etc.)
-│   ├── Layout/       # Portal-wide layout components
-│   └── Ui/           # Base UI primitives
+├── app/              # Application logic and routing
+├── components/       # Interface components
+│   ├── Data/         # Data-related UI
+│   ├── Layout/       # Structural components
+│   └── Ui/           # Base primitives
 ├── public/           # Static assets
-└── types/            # TypeScript definitions
+└── types/            # Type definitions
 ```
 
 ---
 
-## 📄 License
+## License
 
 This project is developed as part of an Internship Task. All rights reserved.
